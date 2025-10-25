@@ -1,0 +1,21 @@
+{
+  "single": {
+    "SINGLE_KEY_1": {
+      "expiry": "2024-12-31T23:59:59",
+      "devices": []
+    }
+  },
+  "multi": {
+    "MULTI_KEY_1": {
+      "expiry": "2024-12-31T23:59:59",
+      "max_devices": 3,
+      "devices": []
+    }
+  },
+  "unlimited": {
+    "UNLIMITED_KEY_1": {
+      "expiry": "",
+      "devices": []
+    }
+  }
+}
